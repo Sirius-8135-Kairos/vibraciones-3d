@@ -1,0 +1,21 @@
+{
+  "name": "vibraciones-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Diagnóstico de vibraciones mecánicas en 3D — grupo motor-bomba centrífuga (ISO 20816 / ISO 18436-2)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "keywords": ["threejs", "vibraciones", "predictivo", "iso20816", "mantenimiento"],
+  "author": "Sirius-8135-Kairos",
+  "license": "MIT",
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4"
+  }
+}
