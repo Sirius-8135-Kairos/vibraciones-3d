@@ -57,9 +57,10 @@ export function drawSpectrum(canvas, m) {
   }
   ctx.stroke();
 
-  for (let f = 0; f < fmax; f += 200) {
+  for (let f = 200; f < fmax; f += 200) {
     axisLabel(ctx, String(f), padL + (f / fmax) * pw, padT + ph + 9);
   }
+  axisLabel(ctx, '0', padL - 4, padT + ph + 9, 'right');
   for (let i = 0; i <= 2; i++) {
     axisLabel(ctx, (ymax * i / 2).toFixed(1).replace('.', ','), padL - 5, padT + ph - (i / 2) * ph, 'right');
   }

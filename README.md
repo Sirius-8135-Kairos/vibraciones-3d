@@ -8,6 +8,12 @@ envolvente de aceleración y clasificación de severidad según **ISO 20816-1**
 
 Demo: **https://sirius-8135-kairos.github.io/vibraciones-3d/**
 
+| Vista general | Corte (internos) |
+|---|---|
+| ![general](docs/img/general.png) | ![corte](docs/img/corte.png) |
+| **Móvil** | **Fallo de rodamiento (envolvente)** |
+| ![móvil](docs/img/movil.png) | ![rodamiento](docs/img/rodamiento.png) |
+
 ## Qué muestra
 
 - Grupo motor-bomba modelado por procedimientos (voluta espiral, impulsor de

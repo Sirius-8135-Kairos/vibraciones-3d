@@ -119,8 +119,8 @@ scene.add(grid);
 
 // marca de seguridad en el suelo
 const ring = new THREE.Mesh(
-  new THREE.RingGeometry(1.72, 1.78, 96),
-  new THREE.MeshBasicMaterial({ color: 0xe8b21a, transparent: true, opacity: 0.22, side: THREE.DoubleSide })
+  new THREE.RingGeometry(1.58, 1.63, 96),
+  new THREE.MeshBasicMaterial({ color: 0xe8b21a, transparent: true, opacity: 0.14, side: THREE.DoubleSide })
 );
 ring.rotation.x = -Math.PI / 2;
 ring.position.set(0.05, 0.006, 0);
