@@ -97,6 +97,7 @@ export function makeMaterials() {
   return {
     pumpPaint: paint(0x0c3d50, 0.55, 0.08),
     motorPaint: paint(0x1e2a33, 0.58, 0.1),
+    motorFins: paint(0x22303a, 0.6, 0.12),
     housingPaint: paint(0x27333c, 0.5, 0.12),
     basePaint: new THREE.MeshStandardMaterial({ color: 0x15181c, metalness: 0.2, roughness: 0.86, roughnessMap: rough }),
     steel: new THREE.MeshStandardMaterial({ color: 0xb9c2c9, metalness: 0.95, roughness: 0.26 }),
@@ -408,7 +409,7 @@ export function buildMachine() {
 
   // aletas longitudinales
   const finGeo = new THREE.BoxGeometry(0.545, 0.030, 0.010);
-  const fins = new THREE.InstancedMesh(finGeo, M.motorPaint, 56);
+  const fins = new THREE.InstancedMesh(finGeo, M.motorFins, 56);
   for (let i = 0; i < 56; i++) {
     const a = (i / 56) * Math.PI * 2;
     _dummy.position.set(MOTOR_X, 0.62 + Math.cos(a) * 0.236, Math.sin(a) * 0.236);
