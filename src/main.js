@@ -311,7 +311,7 @@ const aspectScale = () => {
 
 const VIEWS = {
   general:   { pos: [2.95, 1.72, 3.18], target: [0.00, 0.60, 0], cut: false, explode: 0 },
-  corte:     { pos: [0.40, 1.02, 2.10], target: [-0.22, 0.62, 0], cut: true, explode: 0 },
+  corte:     { pos: [0.78, 1.12, 2.38], target: [-0.16, 0.62, 0], cut: true, explode: 0 },
   explosion: { pos: [3.20, 2.10, 3.30], target: [0.05, 0.66, 0], cut: false, explode: 1 },
   sensores:  { pos: [1.55, 1.42, 1.75], target: [0.18, 0.68, 0], cut: false, explode: 0 }
 };
